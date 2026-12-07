@@ -36,6 +36,8 @@ params:
          url: "https://exukia.github.io/aporia-fagblad/udgivelser/e2026/"
       -  name: Få Aporia på din smartphone
          url: "https://exukia.github.io/aporia-fagblad/hjemmeskærm/"
+      -  name: Theta
+         url: "https://app.theta.dk/invitationer/link/k1.AAAAAAAAAtjv0n1rvHkxZDQywawNRI7rx"
 
   socialIcons: # optional
     - name: "Facebook"
